@@ -1,0 +1,9 @@
+services:
+  backend:
+    build: . #make container from image maked at docker file
+    container_name: backend #container name for execiotion command
+    command: python manage.py runserver 0.0.0.0:8000
+    volumes:
+      - ./core:/App
+    ports:
+      - "8000:8000"
